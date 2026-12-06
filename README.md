@@ -19,7 +19,7 @@ all from your own data, in one Jupyter notebook.
 <br/>
 
 **[How it works](#-how-it-works)** ·
-**[Gallery](#-gallery)** ·
+**[Gallery](#%EF%B8%8F-gallery)** ·
 **[Quickstart](#-quickstart)** ·
 **[Why Kilter is special](#-why-kilter-is-special)** ·
 **[Make it yours](#-make-it-yours)** ·
@@ -123,7 +123,7 @@ KILTER_USERNAME=you@example.com
 KILTER_PASSWORD=your-kilter-password
 ```
 
-Use the **email** you log into the Kilter app with, not your display name.
+Use the **email** you log into the Kilter app with, not your display name. Don't wrap values in quotes: they would be sent as part of the password.
 
 **4. Download the climb catalogue (once)**
 
@@ -180,7 +180,7 @@ The new sync gives you *what* you climbed (a climb ID, date, angle and tries) bu
 
 The notebook is plain pandas and matplotlib, so change anything you like. Places most people will want to touch:
 
-- **Points score (section 10).** `FONT_GRADE_POINTS` sets how much each grade is worth, and grades not listed score 0. Mine stops at 6C+. If you climb harder, add 7A and up, and give each new grade a colour in `GRADE_COLORS`.
+- **Points score (section 10).** `FONT_GRADE_POINTS` sets how much each grade is worth, and grades not listed score 0. Mine stops at 6C+. If you climb harder, add 7A and up, give each new grade a colour in `GRADE_COLORS`, and append it to `GRADE_ORDER`. The chart only draws grades listed there.
 - **Notebook title and intro.** The first cell says what the notebook is. Make it about you.
 - **New charts.** `output` has one row per climb per session, with these columns: `board`, `angle`, `climb_name`, `date`, `logged_grade`, `displayed_grade`, `is_benchmark`, `tries`, `is_mirror`, `sessions_count`, `tries_total`, `is_repeat`, `is_ascent`, `comment`.
 
